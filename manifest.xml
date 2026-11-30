@@ -20,4 +20,7 @@
   <!-- Evolver: fix the power menu settings crash on Wi-Fi-only devices -->
   <remove-project name="packages_apps_Evolver" />
   <project path="packages/apps/Evolver" name="ivo9990/packages_apps_Evolver" remote="github" revision="cnb" />
+  <!-- frameworks/base: desktop mode QS tile + crop desktop windows during launch animations -->
+  <remove-project name="frameworks_base" />
+  <project path="frameworks/base" name="ivo9990/frameworks_base" remote="github" revision="cnb" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 </manifest>
