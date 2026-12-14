@@ -15,12 +15,12 @@
 
   <!-- Overrides with muyu fixes -->
   <!-- thermal-hal: map soc_id 642 (cliffsp) to the cliffs sensor configs -->
-  <remove-project name="LineageOS/android_hardware_qcom_thermal" />
-  <project path="hardware/qcom-caf/thermal" name="ivo9990/android_hardware_qcom_thermal" remote="github" revision="lineage-24.0" groups="kaanapali-vendor,qcom" />
+  <remove-project name="hardware_qcom_thermal" />
+  <project path="hardware/qcom-caf/thermal" name="ivo9990/android_hardware_qcom_thermal" remote="github" revision="muyu-12.5" groups="qcom,kaanapali-vendor" />
   <!-- Evolver: fix the power menu settings crash on Wi-Fi-only devices -->
   <remove-project name="packages_apps_Evolver" />
-  <project path="packages/apps/Evolver" name="ivo9990/packages_apps_Evolver" remote="github" revision="cnb" />
+  <project path="packages/apps/Evolver" name="ivo9990/packages_apps_Evolver" remote="github" revision="muyu-12.5" />
   <!-- frameworks/base: desktop mode QS tile + crop desktop windows during launch animations -->
   <remove-project name="frameworks_base" />
-  <project path="frameworks/base" name="ivo9990/frameworks_base" remote="github" revision="cnb" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project path="frameworks/base" name="ivo9990/frameworks_base" remote="github" revision="muyu-12.5" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 </manifest>
